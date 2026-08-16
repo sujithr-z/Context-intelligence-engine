@@ -1,0 +1,12 @@
+# Core MCP SDK (FastMCP is included in this package)
+mcp>=1.6.0
+
+# GitHub REST API calls
+requests>=2.31.0
+
+# Optional PDF text extraction (server degrades gracefully if this is missing)
+pypdf>=4.0.0
+
+# Needed only for --transport http
+uvicorn>=0.29.0
+starlette>=0.37.0
