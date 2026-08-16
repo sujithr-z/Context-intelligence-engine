@@ -1,0 +1,7 @@
+*.pdf
+MCP_APPLICATION/files/*.pdf
+*.exe
+*.zip
+.venv/
+*.pyc
+__pycache__/
